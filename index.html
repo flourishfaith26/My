@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body style="height: 100vh; display: flex; justify-content: center; align-items: center;">
+
+    <div class="container"
+        style="border: none; width: 435px; height: 640px; background-color: black; padding: 0 2px; border-radius: 30px; justify-content: center; font-weight: 400;">
+        <input type="text" id="input"
+            style="margin-top: 85px; text-align: end; width: 98%; padding-top: 20px; font-size: 50px; color: azure;">
+        <div class="sub-container"
+            style="background-color: black; width: 200px; height: 200px; border-radius: 10px; display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 5px; margin-top: 10px; margin-left: 10px;">
+            <button onclick="clearInput()">AC</button>
+            <button onclick="toggleSign()">+/-</button>
+            <button onclick="inputValue('/100')">%</button>
+            <button onclick="inputValue('/')">/</button>
+            <button onclick="inputValue(7)">7</button>
+            <button onclick="inputValue(8)">8</button>
+            <button onclick="inputValue(9)">9</button>
+            <button onclick="inputValue('*')">X</button>
+            <button onclick="inputValue(4)">4</button>
+            <button onclick="inputValue(5)">5</button>
+            <button onclick="inputValue(6)">6</button>
+            <button onclick="inputValue('-')">-</button>
+            <button onclick="inputValue(1)">1</button>
+            <button onclick="inputValue(2)">2</button>
+            <button onclick="inputValue(3)">3</button>
+            <button onclick="inputValue('+')">+</button>
+            <button onclick="remove()"><i class="fa-solid fa-delete-left"></i></script></i></button>
+            <button onclick="inputValue(0)">0</button>
+            <button onclick="inputValue('.')">.</button>
+            <button onclick="calc()">=</button>
+
+        </div>
+
+    </div>
+
+
+
+</body>
+<script src="script.js"></script>
+
+</html>

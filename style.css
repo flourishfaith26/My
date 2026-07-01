@@ -1,0 +1,24 @@
+button {
+    width: 100px;
+    height: 85px;
+    font-size: 30px;
+    border-radius: 50px;
+    gap: 10px;
+    background-color: #2a2a2c;
+    border: none;
+    color: white;
+}
+input {
+    border: none;
+    /* margin-left: 5px; */
+    background-color: transparent;
+    color: white;
+    outline: black;
+}
+.sub-container :nth-child(-n+3) {
+    background-color: rgb(80, 79, 79);
+}
+.sub-container :nth-child(4n) {
+    background-color: rgb(203, 141, 8);
+}
+
